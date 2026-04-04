@@ -1,0 +1,46 @@
+# Five in a Row - Run Commands (PowerShell)
+
+Use these commands in the project folder:
+
+## First-time setup
+
+1) Create virtual environment
+```powershell
+py -3.13 -m venv .venv
+```
+Creates an isolated Python environment in `.venv`.
+
+2) Activate virtual environment
+```powershell
+& .\.venv\Scripts\Activate.ps1
+```
+Switches terminal to use the project's local Python and packages.
+
+3) Install required libraries
+```powershell
+python -m pip install pygame numpy
+```
+Installs the dependencies used by the game.
+
+4) Start the game
+```powershell
+python main.py
+```
+Runs the game window.
+
+## Every next run
+
+```powershell
+& .\.venv\Scripts\Activate.ps1
+python main.py
+```
+Activate environment, then launch the game.
+
+## If PowerShell blocks activation script
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+& .\.venv\Scripts\Activate.ps1
+```
+Temporarily allows script execution only for the current terminal session.
+
